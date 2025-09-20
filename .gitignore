@@ -1,0 +1,13 @@
+# Dependencies
+/node_modules
+
+# WhatsApp Web JS session data
+.wwebjs_auth/
+
+# Secret files
+serviceAccountKey.json
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
